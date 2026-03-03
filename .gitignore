@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+doc_vectorstore/
+uploads/*
+!uploads/.gitkeep
+
+.env
+*.pyc
+*.pyo
+*.tmp
