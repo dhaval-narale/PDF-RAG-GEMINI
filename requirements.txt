@@ -1,0 +1,21 @@
+# App
+streamlit==1.38.0
+python-dotenv==1.0.1
+
+# LangChain stack (versions aligned)
+langchain==0.3.7
+langchain-community==0.3.7
+langchain-text-splitters==0.3.2
+langchain-chroma==0.1.4
+langchain-huggingface==0.1.2
+langchain-google-genai==2.0.4
+
+# Vector DB
+chromadb==0.5.17
+
+# Embeddings
+sentence-transformers==2.7.0
+torch>=2.2.0
+
+# PDF parsing for PyPDFLoader
+pypdf==4.3.1
