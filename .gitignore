@@ -8,3 +8,4 @@ uploads/*
 *.pyc
 *.pyo
 *.tmp
+.env
